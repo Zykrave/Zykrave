@@ -15,7 +15,7 @@ I'm an ambivert — sometimes the loudest in the room when the topic's right, so
 
 ### 🛠️ What I Build
 
-Self-taught creator and developer from Bangladesh 🇧🇩. I build open-source Android apps, HTML templates, and creative web projects under the Zykrave brand.
+Self-taught creator and developer. I build open-source Android apps, HTML templates, and creative web projects under the Zykrave brand.
 
 ### 💭 Final Thought
 
