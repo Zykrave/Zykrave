@@ -20,22 +20,7 @@
 
 ## 💫 About Me
 
-**Yo, most people online know me as Zykrave ⚡.** I'm a self-taught creator and developer. I build open-source Android apps and creative web projects under the Zykrave brand.
-
-Outside of code, I'm that quiet anime geek who notices the small details others miss — the way a soundtrack hits at the perfect moment, or how a single line can break your heart.
-
-### 🌙 My Vibe
-
-- **Ambivert** — loudest in the room when the topic's right, lost in my own world the rest of the time
-- **Lo-fi beats** and late-night anime marathons
-- **Shows that hit deep** — dark, emotional, or just beautifully weird
-
-### ⚡ What I Love
-
-- Characters who think before they act, and still break sometimes
-- Music that makes silence feel loud
-- World-building that feels real
-- Anime that makes you stare at the screen after the credits, questioning life
+I'm **Zykrave ⚡** — a self-taught developer building open-source Android apps. Detail-focused, always learning, and a lifelong anime fan.
 
 > *"Quiet souls see the loudest stories."*
 
