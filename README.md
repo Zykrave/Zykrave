@@ -1,91 +1,172 @@
-<!-- Hero -->
+<!-- ============ HERO ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F2EBDD,100:2B47E8&text=Zykrave&fontSize=80&fontColor=1A1714&fontAlignY=38&animation=fadeIn&desc=Quiet%20souls%20see%20the%20loudest%20stories&descSize=18&descAlignY=60&descAlign=50" alt="Zykrave" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" alt="Zykrave — Quiet souls see the loudest stories" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Zykrave">
-    <img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=700&size=22&duration=3000&pause=900&color=2B47E8&center=true&vCenter=true&width=520&lines=Self-taught+creator+%26+developer;Open-source+Android+apps;Anime+geek+%E2%9A%A1+Detail+noticer;Calm.+Sharp.+Anime." alt="Typing intro" />
+  <a href="https://youtube.com/@Zykrave">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/YouTube-7B91FF?style=for-the-badge&logo=youtube&logoColor=171512">
+      <img src="https://img.shields.io/badge/YouTube-2B47E8?style=for-the-badge&logo=youtube&logoColor=FBF8F1" alt="YouTube">
+    </picture>
+  </a>
+  <a href="https://instagram.com/zykrave">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Instagram-7B91FF?style=for-the-badge&logo=instagram&logoColor=171512">
+      <img src="https://img.shields.io/badge/Instagram-2B47E8?style=for-the-badge&logo=instagram&logoColor=FBF8F1" alt="Instagram">
+    </picture>
+  </a>
+  <a href="https://anilist.co/user/Zykrave">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/AniList-7B91FF?style=for-the-badge&logo=anilist&logoColor=171512">
+      <img src="https://img.shields.io/badge/AniList-2B47E8?style=for-the-badge&logo=anilist&logoColor=FBF8F1" alt="AniList">
+    </picture>
+  </a>
+  <a href="https://zykrave-omniverse.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-F2EBDD?style=for-the-badge&logo=vercel&logoColor=171512">
+      <img src="https://img.shields.io/badge/Portfolio-1A1714?style=for-the-badge&logo=vercel&logoColor=F2EBDD" alt="Portfolio">
+    </picture>
   </a>
 </p>
 
-<p align="center">
-  <a href="https://youtube.com/@Zykrave"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://instagram.com/zykrave"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://anilist.co/user/Zykrave"><img src="https://img.shields.io/badge/AniList-02A9FF?style=for-the-badge&logo=anilist&logoColor=white" alt="AniList" /></a>
-  <a href="https://zykrave-omniverse.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2B47E8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-</p>
+<br>
 
----
-
-## 💫 About Me
+<!-- ============ ABOUT ============ -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-about-dark.svg">
+  <img src="assets/h-about-light.svg" alt="About Me" width="100%">
+</picture>
 
 I'm **Zykrave ⚡** — a self-taught developer building open-source Android apps. Detail-focused, always learning, and a lifelong anime fan.
 
-> *"Quiet souls see the loudest stories."*
+```kotlin
+object Zykrave {
+    val role      = "Self-taught developer"
+    val location  = "Bangladesh"
+    val building  = listOf("Open-source Android apps", "Zykrave Omniverse")
+    val focus     = listOf("Clean UI/UX", "Kotlin", "Android")
+    val style     = "Calm. Sharp. Anime."
+    val motto     = "Quiet souls see the loudest stories."
+}
+```
 
----
+<br>
 
-## 🚀 Projects
-
-| Project | What it is | Status |
-|---|---|---|
-| 🌸 [**Anirumy**](https://github.com/Zykrave/Anirumy) | Android AniList client (fork of AniHyou) with a Gallery tab | ✅ Active |
-| 🧰 [**ToolixHub**](https://github.com/Zykrave/ToolixHub) | All-in-one offline multitool app for Android | ✅ Active |
-| 📖 **Nekoumy** | Android book reader app | 🛠️ Under development |
-| 🎵 **Yorune** | Android music and video player | 🛠️ Under development |
-| 🌙 **Qelun-Gallery** | Android photo and video gallery | 🛠️ Under development |
-| 📶 **WIFUMI** | Speed test, Wi-Fi analyzer and network tools for Android | 🛠️ Under development |
-| ⌨️ **Kakushi-Keyboard** | Privacy-focused Android keyboard | 💤 Planned |
-| 🌐 **Zykrave Omniverse** | My personal portfolio site | 🔗 [Live](https://zykrave-omniverse.vercel.app) |
-| 🗃️ [**Kuro**](https://github.com/Zykrave/aniyomi-Kuro) | Anime/manga app (Aniyomi fork) | 🗄️ Archived |
-
-> 📦 Find all the source code in my [repositories](https://github.com/Zykrave?tab=repositories).
-
----
-
-## 💻 Tech Stack
-
-**Android**
-
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-
-**Web**
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-
-**Other languages and tools**
-
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
----
-
-## 📊 GitHub Stats
+<!-- ============ PROJECTS ============ -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg">
+  <img src="assets/h-projects-light.svg" alt="Projects" width="100%">
+</picture>
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Zykrave&show_icons=true&bg_color=F9F4EA&title_color=2B47E8&text_color=1A1714&icon_color=2B47E8&border_color=DDD3C2&include_all_commits=false&count_private=false" alt="GitHub stats" /><br/>
-  <img src="https://streak-stats.demolab.com/?user=Zykrave&background=F9F4EA&border=DDD3C2&stroke=DDD3C2&ring=2B47E8&fire=E5383B&currStreakNum=1A1714&sideNums=1A1714&currStreakLabel=2B47E8&sideLabels=6E665B&dates=6E665B" alt="GitHub streak" /><br/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Zykrave&layout=compact&bg_color=F9F4EA&title_color=2B47E8&text_color=1A1714&border_color=DDD3C2" alt="Top languages" />
+  <a href="https://github.com/Zykrave/Anirumy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-anirumy-dark.svg"><img src="assets/card-anirumy-light.svg" alt="Anirumy — Android AniList client" width="49%"></picture></a>
+  <a href="https://github.com/Zykrave/ToolixHub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-toolix-dark.svg"><img src="assets/card-toolix-light.svg" alt="ToolixHub — offline multitool for Android" width="49%"></picture></a>
 </p>
-
-### ✍️ Random Dev Quote
-
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" alt="Random dev quote" />
+  <a href="https://github.com/Zykrave?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nekoumy-dark.svg"><img src="assets/card-nekoumy-light.svg" alt="Nekoumy — Android book reader (in development)" width="49%"></picture></a>
+  <a href="https://github.com/Zykrave?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-yorune-dark.svg"><img src="assets/card-yorune-light.svg" alt="Yorune — Android music and video player (in development)" width="49%"></picture></a>
 </p>
-
----
-
-## 💰 Support My Work
-
 <p align="center">
-  <a href="https://ko-fi.com/zykrave"><img src="https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi" /></a>
+  <a href="https://github.com/Zykrave?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-qelun-dark.svg"><img src="assets/card-qelun-light.svg" alt="Qelun-Gallery — Android photo and video gallery (in development)" width="49%"></picture></a>
+  <a href="https://github.com/Zykrave?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-wifumi-dark.svg"><img src="assets/card-wifumi-light.svg" alt="WIFUMI — speed test and network tools (in development)" width="49%"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Zykrave?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kakushi-dark.svg"><img src="assets/card-kakushi-light.svg" alt="Kakushi-Keyboard — privacy-focused keyboard (planned)" width="49%"></picture></a>
+  <a href="https://github.com/Zykrave/aniyomi-Kuro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kuro-dark.svg"><img src="assets/card-kuro-light.svg" alt="Kuro — Aniyomi fork (archived)" width="49%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Zykrave"><img src="https://komarev.com/ghpvc/?username=Zykrave&color=2B47E8&style=flat-square&label=Profile+views" alt="Profile views" /></a>
+  🌐 My portfolio, <a href="https://zykrave-omniverse.vercel.app"><b>Zykrave Omniverse</b></a>, is live &nbsp;·&nbsp; 📦 All source code is in my <a href="https://github.com/Zykrave?tab=repositories"><b>repositories</b></a>
 </p>
 
-<!-- Footer -->
+<br>
+
+<!-- ============ TECH STACK ============ -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg">
+  <img src="assets/h-stack-light.svg" alt="Tech Stack" width="100%">
+</picture>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2B47E8,100:F2EBDD&section=footer" alt="" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin,java,androidstudio&theme=dark">
+    <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio&theme=light" alt="Android: Kotlin, Java, Android Studio">
+  </picture>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,js,nextjs,nodejs,vercel,firebase&theme=dark">
+    <img src="https://skillicons.dev/icons?i=html,js,nextjs,nodejs,vercel,firebase&theme=light" alt="Web: HTML, JavaScript, Next.js, Node.js, Vercel, Firebase">
+  </picture>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,dotnet,githubactions&theme=dark">
+    <img src="https://skillicons.dev/icons?i=c,cpp,dotnet,githubactions&theme=light" alt="Other: C, C++, .NET, GitHub Actions">
+  </picture>
+</p>
+
+<br>
+
+<!-- ============ GITHUB STATS ============ -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-stats-dark.svg">
+  <img src="assets/h-stats-light.svg" alt="GitHub Stats" width="100%">
+</picture>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=Zykrave&show_icons=true&bg_color=26221D&title_color=7B91FF&text_color=F2EBDD&icon_color=7B91FF&border_color=34302A&border_radius=16">
+    <img src="https://github-readme-stats.shion.dev/api?username=Zykrave&show_icons=true&bg_color=FBF8F1&title_color=2B47E8&text_color=1A1714&icon_color=2B47E8&border_color=DDD3C2&border_radius=16" alt="GitHub stats" height="170">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=Zykrave&layout=compact&bg_color=26221D&title_color=7B91FF&text_color=F2EBDD&border_color=34302A&border_radius=16">
+    <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Zykrave&layout=compact&bg_color=FBF8F1&title_color=2B47E8&text_color=1A1714&border_color=DDD3C2&border_radius=16" alt="Top languages" height="170">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Zykrave&background=26221D&border=34302A&stroke=34302A&ring=7B91FF&fire=E5383B&currStreakNum=F2EBDD&sideNums=F2EBDD&currStreakLabel=7B91FF&sideLabels=A39A8B&dates=A39A8B&border_radius=16">
+    <img src="https://streak-stats.demolab.com/?user=Zykrave&background=FBF8F1&border=DDD3C2&stroke=DDD3C2&ring=2B47E8&fire=E5383B&currStreakNum=1A1714&sideNums=1A1714&currStreakLabel=2B47E8&sideLabels=6E665B&dates=6E665B&border_radius=16" alt="GitHub streak">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Zykrave&theme=gruvbox">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Zykrave&theme=solarized" alt="Contribution activity graph" width="100%">
+  </picture>
+</p>
+
+<br>
+
+<!-- ============ SUPPORT ============ -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-support-dark.svg">
+  <img src="assets/h-support-light.svg" alt="Support My Work" width="100%">
+</picture>
+
+<p align="center">
+  <a href="https://ko-fi.com/zykrave">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Support_me_on_Ko--fi-7B91FF?style=for-the-badge&logo=ko-fi&logoColor=171512">
+      <img src="https://img.shields.io/badge/Support_me_on_Ko--fi-2B47E8?style=for-the-badge&logo=ko-fi&logoColor=FBF8F1" alt="Ko-fi">
+    </picture>
+  </a>
+  <br><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=Zykrave&color=7B91FF&style=flat-square&label=Profile+views">
+    <img src="https://komarev.com/ghpvc/?username=Zykrave&color=2B47E8&style=flat-square&label=Profile+views" alt="Profile views">
+  </picture>
+</p>
+
+<!-- ============ FOOTER ============ -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+    <img src="assets/footer-light.svg" alt="Calm. Sharp. Anime." width="100%">
+  </picture>
 </p>
