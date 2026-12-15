@@ -18,9 +18,9 @@
   <rect x="16" y="16" width="568" height="168" fill="#1F1C18"/>
   <circle cx="471" cy="118" r="70" fill="#A39A8B" opacity=".07"/>
 </g>
-<text x="34" y="164" font-family="M300" font-size="92" letter-spacing="-4" fill="#F2EBDD" opacity=".9">08</text>
+<text x="34" y="164" font-family="M300" font-size="92" letter-spacing="-4" fill="#F2EBDD" opacity=".9">06</text>
 <rect x="34" y="34" width="118.402" height="26" rx="13" fill="none" stroke="#34302A" stroke-width="1.5"/>
-<text x="46" y="51.5" font-family="M700" font-size="11" letter-spacing="2" fill="#A39A8B">PROJECT / 08</text>
+<text x="46" y="51.5" font-family="M700" font-size="11" letter-spacing="2" fill="#A39A8B">PROJECT / 06</text>
 <g class="ill"><rect x="10" y="22" width="80" height="18" rx="5" fill="#A39A8B" fill-opacity=".18"/><rect x="10" y="22" width="80" height="18" rx="5" fill="none" stroke="#A39A8B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M16,40 V76 A6,6 0 0 0 22,82 H78 A6,6 0 0 0 84,76 V40" fill="none" stroke="#A39A8B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M40,54 H60" fill="none" stroke="#A39A8B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
 <g transform="translate(449.236,34)">
   <rect width="116.764" height="26" rx="13" fill="#26221D" stroke="#34302A" stroke-width="1.5"/>
