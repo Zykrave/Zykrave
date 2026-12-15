@@ -156,6 +156,18 @@ object Zykrave {
       <img src="https://img.shields.io/badge/Support_me_on_Ko--fi-2B47E8?style=for-the-badge&logo=ko-fi&logoColor=FBF8F1" alt="Ko-fi">
     </picture>
   </a>
+  <a href="https://www.patreon.com/Zykrave">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Patreon-7B91FF?style=for-the-badge&logo=patreon&logoColor=171512">
+      <img src="https://img.shields.io/badge/Patreon-2B47E8?style=for-the-badge&logo=patreon&logoColor=FBF8F1" alt="Patreon">
+    </picture>
+  </a>
+  <a href="https://www.patreon.com/Zykrave/membership">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Join_Membership-F2EBDD?style=for-the-badge&logo=patreon&logoColor=171512">
+      <img src="https://img.shields.io/badge/Join_Membership-1A1714?style=for-the-badge&logo=patreon&logoColor=F2EBDD" alt="Patreon Membership">
+    </picture>
+  </a>
   <br><br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=Zykrave&color=7B91FF&style=flat-square&label=Profile+views">
