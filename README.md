@@ -68,7 +68,7 @@ object Zykrave {
 </p>
 <p align="center">
   <a href="https://github.com/Zykrave?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nekoumy-dark.svg"><img src="assets/card-nekoumy-light.svg" alt="Nekoumy — Android book reader (in development)" width="49%"></picture></a>
-  <a href="https://github.com/Zykrave/Yorune"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-yorune-dark.svg"><img src="assets/card-yorune-light.svg" alt="Yorune — Android music and video player (in development)" width="49%"></picture></a>
+  <a href="https://github.com/Zykrave/Yorune"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-yorune-dark.svg"><img src="assets/card-yorune-light.svg" alt="Yorune — Android music and video player" width="49%"></picture></a>
 </p>
 <p align="center">
   <a href="https://github.com/Zykrave/Kakushi-board"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kakushi-dark.svg"><img src="assets/card-kakushi-light.svg" alt="Kakushi-board — privacy-focused keyboard" width="49%"></picture></a>
