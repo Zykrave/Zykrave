@@ -30,7 +30,7 @@
 </g>
 <g class="draw"><g class="" transform="translate(28.0,233.0) scale(0.6420,0.8333)"><path d="M2,7.2 C18,3.6 46,2.2 82,2.4 C122,2.6 162,2.9 191,4.6 C199,5.1 200,7.6 193,8.4 C160,10.2 118,9.6 84,10.1 C52,10.6 24,11.3 7,10.4 C0,10 -1,8 2,7.2 Z" fill="#B3222F" opacity="0.85"/></g></g>
 <text x="32" y="228" font-family="M800" font-size="32" letter-spacing="-0.5" fill="#1A1714">Tsubaky</text>
-<text x="32" y="258" font-family="M700" font-size="12" letter-spacing="2.4" fill="#B3222F">ANDROID · EDITOTSU FORK</text>
+<text x="32" y="258" font-family="M700" font-size="12" letter-spacing="2.4" fill="#B3222F">ANDROID · ANILIST CLIENT</text>
 <text x="32" y="290" font-family="M400" font-size="17" fill="#6E665B">Anime and manga tracking with</text><text x="32" y="315" font-family="M400" font-size="17" fill="#6E665B">AniList and MyAnimeList.</text>
 <line x1="32" y1="334" x2="568" y2="334" stroke="#DDD3C2" stroke-width="1.5"/>
 <text x="32" y="363" font-family="M700" font-size="15" fill="#2B47E8">View repository  →</text>
