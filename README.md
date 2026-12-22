@@ -81,6 +81,24 @@ object Zykrave {
 
 <br>
 
+<!-- ============ APP DOWNLOADS:START ============ -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg">
+  <img src="assets/h-projects-light.svg" alt="App Downloads" width="100%">
+</picture>
+
+<p align="center">
+  <b>📦 Total APK downloads: <span id="total-apk-downloads">Updated automatically</span></b>
+</p>
+
+<!-- DOWNLOAD-STATS:START -->
+<!-- DOWNLOAD-STATS:END -->
+
+<p align="center"><sub>Counts are summed from APK assets attached to GitHub Releases. Updated daily by GitHub Actions. These are downloads, not unique users or installs.</sub></p>
+<!-- ============ APP DOWNLOADS:END ============ -->
+
+<br>
+
 <!-- ============ TECH STACK ============ -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg">
