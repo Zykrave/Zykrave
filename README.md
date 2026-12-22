@@ -72,7 +72,7 @@ object Zykrave {
 </p>
 <p align="center">
   <a href="https://github.com/Zykrave/Kakushi-board"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kakushi-dark.svg"><img src="assets/card-kakushi-light.svg" alt="Kakushi-board — privacy-focused keyboard" width="49%"></picture></a>
-  <a href="https://github.com/Zykrave/aniyomi-Kuro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kuro-dark.svg"><img src="assets/card-kuro-light.svg" alt="Kuro — Aniyomi fork (archived)" width="49%"></picture></a>
+  <a href="https://github.com/Zykrave/Tsubaky-Media"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tsubaky-dark.svg"><img src="assets/card-tsubaky-light.svg" alt="Tsubaky — Media" width="49%"></picture></a>
 </p>
 
 <p align="center">
