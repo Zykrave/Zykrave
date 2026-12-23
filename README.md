@@ -7,16 +7,16 @@
 </p>
 
 <p align="center">
-  <a href="https://youtube.com/@Zykrave">
+  <a href="https://discord.gg/nRMsPqwfES">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/YouTube-7B91FF?style=for-the-badge&logo=youtube&logoColor=171512">
-      <img src="https://img.shields.io/badge/YouTube-2B47E8?style=for-the-badge&logo=youtube&logoColor=FBF8F1" alt="YouTube">
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Discord-7B91FF?style=for-the-badge&logo=discord&logoColor=171512">
+      <img src="https://img.shields.io/badge/Discord-2B47E8?style=for-the-badge&logo=discord&logoColor=FBF8F1" alt="Discord">
     </picture>
   </a>
-  <a href="https://instagram.com/zykrave">
+  <a href="https://t.me/Zykrave_omniverse">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Instagram-7B91FF?style=for-the-badge&logo=instagram&logoColor=171512">
-      <img src="https://img.shields.io/badge/Instagram-2B47E8?style=for-the-badge&logo=instagram&logoColor=FBF8F1" alt="Instagram">
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Telegram-7B91FF?style=for-the-badge&logo=telegram&logoColor=171512">
+      <img src="https://img.shields.io/badge/Telegram-2B47E8?style=for-the-badge&logo=telegram&logoColor=FBF8F1" alt="Telegram">
     </picture>
   </a>
   <a href="https://anilist.co/user/Zykrave">
