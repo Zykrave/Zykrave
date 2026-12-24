@@ -208,4 +208,5 @@ object Zykrave {
     <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
     <img src="assets/footer-light.svg" alt="Calm. Sharp. Anime." width="100%">
   </picture>
+  This profile supports Palestine 🇵🇸 
 </p>
