@@ -91,19 +91,19 @@ object Zykrave {
 </p>
 
 <!-- DOWNLOAD-STATS:START -->
-**5,381** total APK downloads across **7** tracked apps.
+**5,548** total APK downloads across **7** tracked apps.
 
 | App | APK downloads | Latest release |
 |:--|--:|:--|
-| [Anirumy](https://github.com/Zykrave/Anirumy) | **1,070** | [v2.1.0](https://github.com/Zykrave/Anirumy/releases/tag/v2.1.0) |
-| [ToolixHub](https://github.com/Zykrave/ToolixHub) | **1,497** | [v1.3.0](https://github.com/Zykrave/ToolixHub/releases/tag/v1.3.0) |
-| [Yorune](https://github.com/Zykrave/Yorune) | **564** | [v1.4.1](https://github.com/Zykrave/Yorune/releases/tag/v1.4.1) |
-| [Kakushi-board](https://github.com/Zykrave/Kakushi-board) | **738** | [v1.0.5](https://github.com/Zykrave/Kakushi-board/releases/tag/v1.0.5) |
-| [Tsubaky Media](https://github.com/Zykrave/Tsubaky-Media) | **938** | [v1.1.5](https://github.com/Zykrave/Tsubaky-Media/releases/tag/v1.1.5) |
-| [CleanSwipe](https://github.com/Zykrave/CleanSwipe-releases) | **11** | [v1.0](https://github.com/Zykrave/CleanSwipe-releases/releases/tag/v1.0) |
+| [Anirumy](https://github.com/Zykrave/Anirumy) | **1,085** | [v2.1.0](https://github.com/Zykrave/Anirumy/releases/tag/v2.1.0) |
+| [ToolixHub](https://github.com/Zykrave/ToolixHub) | **1,569** | [v1.3.0](https://github.com/Zykrave/ToolixHub/releases/tag/v1.3.0) |
+| [Yorune](https://github.com/Zykrave/Yorune) | **599** | [v1.4.6](https://github.com/Zykrave/Yorune/releases/tag/v1.4.6) |
+| [Kakushi-board](https://github.com/Zykrave/Kakushi-board) | **762** | [v1.0.5](https://github.com/Zykrave/Kakushi-board/releases/tag/v1.0.5) |
+| [Tsubaky Media](https://github.com/Zykrave/Tsubaky-Media) | **957** | [v1.1.5](https://github.com/Zykrave/Tsubaky-Media/releases/tag/v1.1.5) |
+| [CleanSwipe](https://github.com/Zykrave/CleanSwipe-releases) | **13** | [v1.0](https://github.com/Zykrave/CleanSwipe-releases/releases/tag/v1.0) |
 | [Kuro](https://github.com/Zykrave/aniyomi-Kuro) | **563** | [v1.0.0](https://github.com/Zykrave/aniyomi-Kuro/releases/tag/v1.0.0) |
 
-<sub>Last refreshed: 2027-01-01 06:52 UTC</sub>
+<sub>Last refreshed: 2027-01-02 06:09 UTC</sub>
 <!-- DOWNLOAD-STATS:END -->
 
 <p align="center"><sub>Counts are summed from APK assets attached to GitHub Releases. Updated daily by GitHub Actions. These are downloads, not unique users or installs.</sub></p>
