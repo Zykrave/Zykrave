@@ -46,7 +46,6 @@ I'm **Zykrave ⚡** — a self-taught developer building open-source Android app
 ```kotlin
 object Zykrave {
     val role      = "Self-taught developer"
-    val location  = "Bangladesh"
     val building  = listOf("Open-source Android apps", "Zykrave Omniverse")
     val focus     = listOf("Clean UI/UX", "Kotlin", "Android")
     val style     = "Calm. Sharp. Anime."
