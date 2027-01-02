@@ -169,6 +169,40 @@ object Zykrave {
 
 <br>
 
+<!-- ============ ACHIEVEMENTS ============ -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-achievements-dark.svg">
+  <img src="assets/h-achievements-light.svg" alt="Achievements" width="100%">
+</picture>
+
+<p align="center">
+  <a href="https://github.com/Zykrave?tab=achievements">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/achievements-dark.svg">
+      <img src="assets/achievements-light.svg" alt="GitHub Achievements — Galaxy Brain, Pull Shark, Quickdraw, Starstruck, YOLO" width="100%">
+    </picture>
+  </a>
+</p>
+
+<br>
+
+<!-- ============ CONTRIBUTORS ============ -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-contributors-dark.svg">
+  <img src="assets/h-contributors-light.svg" alt="Contributors" width="100%">
+</picture>
+
+<p align="center">
+  <a href="https://github.com/mbtfelix">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/contributor-mbtfelix-dark.svg">
+      <img src="assets/contributor-mbtfelix-light.svg" alt="Mohammad Bayzed (@mbtfelix) — 15 merged PRs across Tsubaky-Media and FixTB" width="100%">
+    </picture>
+  </a>
+</p>
+
+<br>
+
 <!-- ============ SUPPORT ============ -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-support-dark.svg">

@@ -4,6 +4,7 @@ for the Zykrave GitHub profile README."""
 import os
 import random
 from fonts_data import FONT_B64, METRICS
+from media_data import MEDIA_WEBP_B64
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
 os.makedirs(OUT, exist_ok=True)
@@ -391,7 +392,9 @@ SECTIONS = [
     ("downloads", "03", "App Downloads", "coral"),
     ("stack", "04", "Tech Stack", "pink"),
     ("stats", "05", "GitHub Stats", "mint"),
-    ("support", "06", "Support My Work", "amber"),
+    ("achievements", "06", "Achievements", "violet"),
+    ("contributors", "07", "Contributors", "coral"),
+    ("support", "08", "Support My Work", "amber"),
 ]
 
 
@@ -793,10 +796,205 @@ def footer(theme):
     save(f"footer-{theme}.svg", svg)
 
 
+# =====================================================================
+# ACHIEVEMENTS SHOWCASE (real GitHub achievements + embedded WebP badges)
+# =====================================================================
+ACHIEVEMENTS = [
+    ("galaxy-brain", "Galaxy Brain", "Accepted answers"),
+    ("pull-shark", "Pull Shark", "Merged pull requests"),
+    ("quickdraw", "Quickdraw", "Fast issue / PR close"),
+    ("starstruck", "Starstruck", "Starred repository"),
+    ("yolo", "YOLO", "Merged without review"),
+]
+
+
+def achievements(theme):
+    t = THEMES[theme]
+    W, H = 1200, 278
+    FW, FH = W - 10, H - 10
+    wave_p = "M0,26 Q75,6 150,26 T300,26 T450,26 T600,26 T750,26 T900,26 T1050,26 T1200,26 T1350,26 T1500,26 V80 H0 Z"
+    slots = []
+    centers = [122, 358, 595, 832, 1068]
+    ring_colors = [t["mint"], t["violet"], t["pink"], t["coral"], t["amber"]]
+    for i, ((slug, label, sub), cx) in enumerate(zip(ACHIEVEMENTS, centers)):
+        rc = ring_colors[i % len(ring_colors)]
+        d_off = round(i * 0.45, 2)
+        b64 = MEDIA_WEBP_B64[slug]
+        slots.append(
+            f'<g transform="translate({cx},112)">'
+            f'<circle r="60" fill="{t["panel"]}" stroke="{t["hair_soft"]}" stroke-width="1.5"/>'
+            f'<g class="orbRing" style="animation-duration:{16+i*2}s">'
+            f'<circle r="69" fill="none" stroke="{rc}" stroke-width="1.6" stroke-dasharray="14 8 4 8" opacity=".68"/>'
+            f'</g>'
+            f'<g class="bob" style="animation-delay:{d_off}s">'
+            f'<image href="data:image/webp;base64,{b64}" x="-48" y="-48" width="96" height="96"/>'
+            f'</g>'
+            + sparkle(50, -48, 7, rc, "tw", d_off)
+            + f'</g>'
+            f'<text x="{cx}" y="214" text-anchor="middle" font-family="M800" font-size="18" letter-spacing="-0.2" fill="{t["text"]}">{esc(label)}</text>'
+            f'<text x="{cx}" y="236" text-anchor="middle" font-family="M400" font-size="13" fill="{t["muted"]}">{esc(sub)}</text>'
+        )
+
+    dividers = "".join(
+        f'<line x1="{x}" y1="54" x2="{x}" y2="{FH-56}" stroke="{t["hair_soft"]}" stroke-width="1.2" opacity=".7"/>'
+        for x in (240, 476, 714, 950)
+    )
+
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Zykrave GitHub Achievements: Galaxy Brain, Pull Shark, Quickdraw, Starstruck, YOLO">
+<style>{font_css((400,700,800))}
+.bob{{animation:bob 4.8s ease-in-out infinite}}
+@keyframes bob{{0%,100%{{transform:translateY(0)}}50%{{transform:translateY(-6px)}}}}
+.orbRing{{animation:spin 18s linear infinite;transform-box:fill-box;transform-origin:center}}
+@keyframes spin{{to{{transform:rotate(360deg)}}}}
+.tw{{animation:tw 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}}
+@keyframes tw{{0%,100%{{opacity:.3;transform:scale(.7)}}50%{{opacity:1;transform:scale(1.1)}}}}
+.shine{{animation:shine 5.8s ease-in-out infinite}}
+@keyframes shine{{0%{{transform:translateX(-220px);opacity:0}}28%{{opacity:.14}}55%{{opacity:0}}100%{{transform:translateX(1450px);opacity:0}}}}
+.wave{{animation:wave 9s linear infinite}}
+@keyframes wave{{from{{transform:translateX(0)}}to{{transform:translateX(-300px)}}}}
+.btrace{{stroke-dasharray:260 2640;animation:btrace 7s linear infinite}}
+.btrace2{{stroke-dasharray:180 2720;animation:btrace 7s linear infinite reverse}}
+@keyframes btrace{{to{{stroke-dashoffset:-2900}}}}
+@media (prefers-reduced-motion: reduce){{*,*::before,*::after{{animation:none !important;transition:none !important}}}}
+</style>
+<defs>
+  <pattern id="atone" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="{t["tone"]}"/></pattern>
+  <clipPath id="aclip"><rect x="1.5" y="1.5" width="{FW}" height="{FH}" rx="20"/></clipPath>
+</defs>
+<rect x="8" y="8" width="{FW}" height="{FH}" rx="20" fill="{t["shadow"]}" opacity="{t["shadow_op"]}"/>
+<g clip-path="url(#aclip)">
+  <rect x="1.5" y="1.5" width="{FW}" height="{FH}" fill="{t["card"]}"/>
+  <rect width="{FW}" height="{FH}" fill="url(#atone)" opacity=".06"/>
+  <rect class="shine" x="0" y="0" width="140" height="{H}" fill="{t["mint"]}" opacity=".12" transform="skewX(-22)"/>
+  <g transform="translate(0,224)" opacity=".14"><path class="wave" d="{wave_p}" fill="{t["mint"]}"/></g>
+  {dividers}
+  {"".join(slots)}
+</g>
+<rect x="1.5" y="1.5" width="{FW}" height="{FH}" rx="20" fill="none" stroke="{t["hair"]}" stroke-width="{t["stroke_w"]}"/>
+<rect class="btrace" x="1.5" y="1.5" width="{FW}" height="{FH}" rx="20" fill="none" stroke="{t["mint"]}" stroke-width="2.8" stroke-linecap="round"/>
+<rect class="btrace2" x="1.5" y="1.5" width="{FW}" height="{FH}" rx="20" fill="none" stroke="{t["pink"]}" stroke-width="2.2" stroke-linecap="round"/>
+</svg>'''
+    save(f"achievements-{theme}.svg", svg)
+
+
+# =====================================================================
+# CONTRIBUTOR SPOTLIGHT CARD (Mohammad Bayzed · @mbtfelix)
+# =====================================================================
+def contributor_card(theme):
+    t = THEMES[theme]
+    W, H = 1200, 248
+    FW, FH = W - 10, H - 10
+    wave_p = "M0,26 Q75,6 150,26 T300,26 T450,26 T600,26 T750,26 T900,26 T1050,26 T1200,26 T1350,26 T1500,26 V80 H0 Z"
+    name = "Mohammad Bayzed"
+    nw = text_w(name, 34, 800, -0.5)
+    b64 = MEDIA_WEBP_B64["mbtfelix"]
+    chip1_w = text_w("TSUBAKY-MEDIA · 13 PRs", 11.5, 700, 1.4) + 26
+    chip2_w = text_w("FIXTB · 2 PRs", 11.5, 700, 1.4) + 26
+
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Contributor: Mohammad Bayzed (@mbtfelix) — 15 merged PRs across Tsubaky-Media and FixTB">
+<style>{font_css((300,400,700,800))}
+.pulse{{animation:pulse 1.9s ease-out infinite;transform-box:fill-box;transform-origin:center}}
+@keyframes pulse{{0%{{opacity:.8;transform:scale(1)}}100%{{opacity:0;transform:scale(2.6)}}}}
+.ringSpin{{animation:spin 6s linear infinite;transform-box:fill-box;transform-origin:center}}
+.ringRev{{animation:spin 12s linear infinite reverse;transform-box:fill-box;transform-origin:center}}
+@keyframes spin{{to{{transform:rotate(360deg)}}}}
+.tw{{animation:tw 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}}
+@keyframes tw{{0%,100%{{opacity:.3;transform:scale(.7)}}50%{{opacity:1;transform:scale(1.1)}}}}
+.draw{{animation:draw 1.0s cubic-bezier(.6,0,.2,1) both}}
+@keyframes draw{{from{{clip-path:inset(0 100% 0 0)}}to{{clip-path:inset(0 0 0 0)}}}}
+.shine{{animation:shine 5.6s ease-in-out infinite}}
+@keyframes shine{{0%{{transform:translateX(-220px);opacity:0}}28%{{opacity:.14}}55%{{opacity:0}}100%{{transform:translateX(1450px);opacity:0}}}}
+.wave{{animation:wave 8.5s linear infinite}}
+@keyframes wave{{from{{transform:translateX(0)}}to{{transform:translateX(-300px)}}}}
+.eqm{{animation:eqm 1s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center bottom}}
+@keyframes eqm{{0%{{transform:scaleY(.28)}}55%{{transform:scaleY(1)}}100%{{transform:scaleY(.48)}}}}
+.btrace{{stroke-dasharray:240 2580;animation:btrace 6.5s linear infinite}}
+.btrace2{{stroke-dasharray:170 2650;animation:btrace 6.5s linear infinite reverse}}
+@keyframes btrace{{to{{stroke-dashoffset:-2820}}}}
+@media (prefers-reduced-motion: reduce){{*,*::before,*::after{{animation:none !important;transition:none !important}}.draw{{clip-path:none !important}}}}
+</style>
+<defs>
+  <pattern id="ctone2" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="{t["tone"]}"/></pattern>
+  <linearGradient id="avatarRing" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="{t["mint"]}"/>
+    <stop offset="50%" stop-color="{t["pink"]}"/>
+    <stop offset="100%" stop-color="{t["violet"]}"/>
+  </linearGradient>
+  <clipPath id="cclip"><rect x="1.5" y="1.5" width="{FW}" height="{FH}" rx="20"/></clipPath>
+  <clipPath id="avClip"><circle cx="128" cy="119" r="56"/></clipPath>
+</defs>
+
+<rect x="8" y="8" width="{FW}" height="{FH}" rx="20" fill="{t["shadow"]}" opacity="{t["shadow_op"]}"/>
+<g clip-path="url(#cclip)">
+  <rect x="1.5" y="1.5" width="{FW}" height="{FH}" fill="{t["card"]}"/>
+  <!-- Right halftone accent panel -->
+  <polygon points="885,0 {FW},0 {FW},{FH} 835,{FH}" fill="{t["surface"]}" opacity=".68"/>
+  <polygon points="885,0 {FW},0 {FW},{FH} 835,{FH}" fill="url(#ctone2)" opacity=".12"/>
+  <line x1="885" y1="0" x2="835" y2="{FH}" stroke="{t["mint"]}" stroke-width="1.8" opacity=".5"/>
+  <!-- Shimmer & wave -->
+  <rect class="shine" x="0" y="0" width="130" height="{H}" fill="{t["mint"]}" opacity=".14" transform="skewX(-22)"/>
+  <g transform="translate(0,196)" opacity=".16"><path class="wave" d="{wave_p}" fill="{t["mint"]}"/></g>
+
+  <!-- Avatar with animated neon-blue/OmniUI spinning ring (nod to his Tsubaky-Media PR!) -->
+  <g transform="translate(128,119)">
+    <circle class="pulse" r="62" fill="none" stroke="{t["mint"]}" stroke-width="2"/>
+    <g class="ringRev"><circle r="72" fill="none" stroke="{t["violet"]}" stroke-width="1.5" stroke-dasharray="10 8" opacity=".58"/></g>
+    <g class="ringSpin"><circle r="63" fill="none" stroke="url(#avatarRing)" stroke-width="4.5" stroke-dasharray="135 52" stroke-linecap="round"/></g>
+  </g>
+  <circle cx="128" cy="119" r="57" fill="{t["panel"]}"/>
+  <image href="data:image/webp;base64,{b64}" x="72" y="63" width="112" height="112" clip-path="url(#avClip)" preserveAspectRatio="xMidYMid slice"/>
+  {sparkle(182, 66, 8, t["pink"], "tw", 0.3)}
+
+  <!-- Identity block -->
+  <g transform="translate(236,36)">
+    <rect width="144" height="25" rx="12.5" fill="{t["panel"]}" stroke="{t["hair_soft"]}" stroke-width="1.3"/>
+    <circle class="pulse" cx="15" cy="12.5" r="3.8" fill="{t["mint"]}"/>
+    <circle cx="15" cy="12.5" r="3.8" fill="{t["mint"]}"/>
+    <text x="27" y="16.8" font-family="M700" font-size="11" letter-spacing="2" fill="{t["text"]}">CONTRIBUTOR</text>
+    <text x="160" y="16.8" font-family="M700" font-size="11" letter-spacing="2.2" fill="{t["muted"]}">FRIEND &amp; CO-BUILDER</text>
+  </g>
+
+  <g class="draw">{brush(232, 114, nw+16, 11, t["mint"], opacity=.88)}</g>
+  <text x="236" y="109" font-family="M800" font-size="34" letter-spacing="-0.5" fill="{t["text"]}">{esc(name)}</text>
+  <text x="{236+nw+16}" y="106" font-family="M700" font-size="17" fill="{t["mint"]}">@mbtfelix</text>
+  <text x="236" y="144" font-family="M400" font-size="16" fill="{t["muted"]}">EEE Student at NITER (University of Dhaka)</text>
+
+  <!-- Project contribution chips -->
+  <g transform="translate(236,168)">
+    <rect width="{chip1_w}" height="28" rx="14" fill="{t["mint"]}" fill-opacity=".14" stroke="{t["mint"]}" stroke-opacity=".4" stroke-width="1.2"/>
+    <text x="13" y="18.5" font-family="M700" font-size="11.5" letter-spacing="1.4" fill="{t["mint"]}">TSUBAKY-MEDIA · 13 PRs</text>
+  </g>
+  <g transform="translate({236+chip1_w+12},168)">
+    <rect width="{chip2_w}" height="28" rx="14" fill="{t["violet"]}" fill-opacity=".14" stroke="{t["violet"]}" stroke-opacity=".4" stroke-width="1.2"/>
+    <text x="13" y="18.5" font-family="M700" font-size="11.5" letter-spacing="1.4" fill="{t["violet"]}">FIXTB · 2 PRs</text>
+  </g>
+
+  <!-- Right stats block -->
+  <text x="916" y="106" font-family="M300" font-size="70" letter-spacing="-2" fill="{t["text"]}">15</text>
+  <text x="920" y="132" font-family="M700" font-size="12" letter-spacing="2.4" fill="{t["mint"]}">MERGED PRS</text>
+  <text x="920" y="152" font-family="M400" font-size="13" fill="{t["muted"]}">23 commits · 2 repos</text>
+
+  <!-- Equalizer + CTA -->
+  <g opacity=".88">
+    <rect class="eqm" style="animation-delay:0s" x="1116" y="66" width="7" height="22" rx="2" fill="{t["mint"]}"/>
+    <rect class="eqm" style="animation-delay:.25s" x="1126" y="58" width="7" height="30" rx="2" fill="{t["pink"]}"/>
+    <rect class="eqm" style="animation-delay:.45s" x="1136" y="70" width="7" height="18" rx="2" fill="{t["violet"]}"/>
+  </g>
+  <text x="920" y="196" font-family="M700" font-size="15" fill="{t["mint"]}">View profile  →</text>
+</g>
+<rect x="1.5" y="1.5" width="{FW}" height="{FH}" rx="20" fill="none" stroke="{t["hair"]}" stroke-width="{t["stroke_w"]}"/>
+<rect class="btrace" x="1.5" y="1.5" width="{FW}" height="{FH}" rx="20" fill="none" stroke="{t["mint"]}" stroke-width="2.8" stroke-linecap="round"/>
+<rect class="btrace2" x="1.5" y="1.5" width="{FW}" height="{FH}" rx="20" fill="none" stroke="{t["pink"]}" stroke-width="2.2" stroke-linecap="round"/>
+</svg>'''
+    save(f"contributor-mbtfelix-{theme}.svg", svg)
+
+
 if __name__ == "__main__":
     for th in THEMES:
         hero(th)
         footer(th)
+        achievements(th)
+        contributor_card(th)
         for k, n, ti, ac in SECTIONS:
             header(th, k, n, ti, ac)
         for idx, p in enumerate(PROJECTS):
