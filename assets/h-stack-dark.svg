@@ -13,19 +13,19 @@
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important}.draw{clip-path:none !important}}
 </style>
 <!-- Manga offset number stamp -->
-<rect x="26" y="25" width="78" height="58" rx="12" fill="#FF5DA2" opacity="0.32"/>
-<rect x="22" y="21" width="78" height="58" rx="12" fill="#141826" stroke="#323C59" stroke-width="2"/>
-<text x="61.0" y="61" text-anchor="middle" font-family="M800" font-size="28" letter-spacing="1" fill="#FF5DA2">04</text>
+<rect x="26" y="25" width="78" height="58" rx="12" fill="#C3D1FD" opacity="0.32"/>
+<rect x="22" y="21" width="78" height="58" rx="12" fill="#171D33" stroke="#2A3150" stroke-width="2"/>
+<text x="61.0" y="61" text-anchor="middle" font-family="M800" font-size="28" letter-spacing="1" fill="#C3D1FD">04</text>
 
 <!-- Title + animated brush wipe -->
-<g class="draw"><g class="" transform="translate(122.0,67.0) scale(1.0521,1.0833)"><path d="M2,7.2 C18,3.6 46,2.2 82,2.4 C122,2.6 162,2.9 191,4.6 C199,5.1 200,7.6 193,8.4 C160,10.2 118,9.6 84,10.1 C52,10.6 24,11.3 7,10.4 C0,10 -1,8 2,7.2 Z" fill="#FF5DA2" opacity="0.88"/></g></g>
-<text x="126" y="61" font-family="M800" font-size="36" letter-spacing="-0.5" fill="#F6F0E4">Tech Stack</text>
-<path class="tw" style="animation-delay:0s;transform-box:fill-box;transform-origin:center" d="M344.41999999999996,25 C345.67999999999995,32.74 345.67999999999995,32.74 353.41999999999996,34 C345.67999999999995,35.26 345.67999999999995,35.26 344.41999999999996,43 C343.15999999999997,35.26 343.15999999999997,35.26 335.41999999999996,34 C343.15999999999997,32.74 343.15999999999997,32.74 344.41999999999996,25 Z" fill="#FF5DA2"/>
-<circle class="pulse" cx="366.41999999999996" cy="52" r="4" fill="#FF5DA2"/>
-<circle cx="366.41999999999996" cy="52" r="4" fill="#FF5DA2"/>
+<g class="draw"><g class="" transform="translate(122.0,67.0) scale(1.0521,1.0833)"><path d="M2,7.2 C18,3.6 46,2.2 82,2.4 C122,2.6 162,2.9 191,4.6 C199,5.1 200,7.6 193,8.4 C160,10.2 118,9.6 84,10.1 C52,10.6 24,11.3 7,10.4 C0,10 -1,8 2,7.2 Z" fill="#C3D1FD" opacity="0.88"/></g></g>
+<text x="126" y="61" font-family="M800" font-size="36" letter-spacing="-0.5" fill="#E8ECF6">Tech Stack</text>
+<path class="tw" style="animation-delay:0s;transform-box:fill-box;transform-origin:center" d="M344.41999999999996,25 C345.67999999999995,32.74 345.67999999999995,32.74 353.41999999999996,34 C345.67999999999995,35.26 345.67999999999995,35.26 344.41999999999996,43 C343.15999999999997,35.26 343.15999999999997,35.26 335.41999999999996,34 C343.15999999999997,32.74 343.15999999999997,32.74 344.41999999999996,25 Z" fill="#C3D1FD"/>
+<circle class="pulse" cx="366.41999999999996" cy="52" r="4" fill="#C3D1FD"/>
+<circle cx="366.41999999999996" cy="52" r="4" fill="#C3D1FD"/>
 
 <!-- Hairline track with sliding comet glint + mini spinning reel -->
-<line x1="386.41999999999996" y1="52" x2="1128" y2="52" stroke="#242C44" stroke-width="2"/>
-<rect class="slide" x="386.41999999999996" y="50.5" width="70" height="3" rx="1.5" fill="#FF5DA2"/>
-<g class="reel"><circle cx="1158" cy="52" r="13" fill="none" stroke="#FF5DA2" stroke-width="2.6" stroke-dasharray="5.5 3.4"/><circle cx="1158" cy="52" r="7.5" fill="none" stroke="#FF5DA2" stroke-width="1.4" opacity=".55"/><circle cx="1158" cy="52" r="3.6" fill="#FF5DA2"/></g>
+<line x1="386.41999999999996" y1="52" x2="1128" y2="52" stroke="#26305A" stroke-width="2"/>
+<rect class="slide" x="386.41999999999996" y="50.5" width="70" height="3" rx="1.5" fill="#C3D1FD"/>
+<g class="reel"><circle cx="1158" cy="52" r="13" fill="none" stroke="#C3D1FD" stroke-width="2.6" stroke-dasharray="5.5 3.4"/><circle cx="1158" cy="52" r="7.5" fill="none" stroke="#C3D1FD" stroke-width="1.4" opacity=".55"/><circle cx="1158" cy="52" r="3.6" fill="#C3D1FD"/></g>
 </svg>

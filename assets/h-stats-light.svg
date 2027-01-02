@@ -13,19 +13,19 @@
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important}.draw{clip-path:none !important}}
 </style>
 <!-- Manga offset number stamp -->
-<rect x="26" y="25" width="78" height="58" rx="12" fill="#0D9488" opacity="0.88"/>
-<rect x="22" y="21" width="78" height="58" rx="12" fill="#FFFDF8" stroke="#1E1A16" stroke-width="2"/>
-<text x="61.0" y="61" text-anchor="middle" font-family="M800" font-size="28" letter-spacing="1" fill="#171412">05</text>
+<rect x="26" y="25" width="78" height="58" rx="12" fill="#1E3A8A" opacity="0.88"/>
+<rect x="22" y="21" width="78" height="58" rx="12" fill="#FFFFFF" stroke="#26305A" stroke-width="2"/>
+<text x="61.0" y="61" text-anchor="middle" font-family="M800" font-size="28" letter-spacing="1" fill="#111827">05</text>
 
 <!-- Title + animated brush wipe -->
-<g class="draw"><g class="" transform="translate(122.0,67.0) scale(1.2080,1.0833)"><path d="M2,7.2 C18,3.6 46,2.2 82,2.4 C122,2.6 162,2.9 191,4.6 C199,5.1 200,7.6 193,8.4 C160,10.2 118,9.6 84,10.1 C52,10.6 24,11.3 7,10.4 C0,10 -1,8 2,7.2 Z" fill="#0D9488" opacity="0.88"/></g></g>
-<text x="126" y="61" font-family="M800" font-size="36" letter-spacing="-0.5" fill="#171412">GitHub Stats</text>
-<path class="tw" style="animation-delay:0s;transform-box:fill-box;transform-origin:center" d="M375.604,25 C376.864,32.74 376.864,32.74 384.604,34 C376.864,35.26 376.864,35.26 375.604,43 C374.344,35.26 374.344,35.26 366.604,34 C374.344,32.74 374.344,32.74 375.604,25 Z" fill="#0D9488"/>
-<circle class="pulse" cx="397.604" cy="52" r="4" fill="#0D9488"/>
-<circle cx="397.604" cy="52" r="4" fill="#0D9488"/>
+<g class="draw"><g class="" transform="translate(122.0,67.0) scale(1.2080,1.0833)"><path d="M2,7.2 C18,3.6 46,2.2 82,2.4 C122,2.6 162,2.9 191,4.6 C199,5.1 200,7.6 193,8.4 C160,10.2 118,9.6 84,10.1 C52,10.6 24,11.3 7,10.4 C0,10 -1,8 2,7.2 Z" fill="#1E3A8A" opacity="0.88"/></g></g>
+<text x="126" y="61" font-family="M800" font-size="36" letter-spacing="-0.5" fill="#111827">GitHub Stats</text>
+<path class="tw" style="animation-delay:0s;transform-box:fill-box;transform-origin:center" d="M375.604,25 C376.864,32.74 376.864,32.74 384.604,34 C376.864,35.26 376.864,35.26 375.604,43 C374.344,35.26 374.344,35.26 366.604,34 C374.344,32.74 374.344,32.74 375.604,25 Z" fill="#1E3A8A"/>
+<circle class="pulse" cx="397.604" cy="52" r="4" fill="#1E3A8A"/>
+<circle cx="397.604" cy="52" r="4" fill="#1E3A8A"/>
 
 <!-- Hairline track with sliding comet glint + mini spinning reel -->
-<line x1="417.604" y1="52" x2="1128" y2="52" stroke="#D5C8B2" stroke-width="2"/>
-<rect class="slide" x="417.604" y="50.5" width="70" height="3" rx="1.5" fill="#0D9488"/>
-<g class="reel"><circle cx="1158" cy="52" r="13" fill="none" stroke="#0D9488" stroke-width="2.6" stroke-dasharray="5.5 3.4"/><circle cx="1158" cy="52" r="7.5" fill="none" stroke="#0D9488" stroke-width="1.4" opacity=".55"/><circle cx="1158" cy="52" r="3.6" fill="#0D9488"/></g>
+<line x1="417.604" y1="52" x2="1128" y2="52" stroke="#D8DEEA" stroke-width="2"/>
+<rect class="slide" x="417.604" y="50.5" width="70" height="3" rx="1.5" fill="#1E3A8A"/>
+<g class="reel"><circle cx="1158" cy="52" r="13" fill="none" stroke="#1E3A8A" stroke-width="2.6" stroke-dasharray="5.5 3.4"/><circle cx="1158" cy="52" r="7.5" fill="none" stroke="#1E3A8A" stroke-width="1.4" opacity=".55"/><circle cx="1158" cy="52" r="3.6" fill="#1E3A8A"/></g>
 </svg>

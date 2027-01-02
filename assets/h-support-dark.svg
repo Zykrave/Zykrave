@@ -13,19 +13,19 @@
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important}.draw{clip-path:none !important}}
 </style>
 <!-- Manga offset number stamp -->
-<rect x="26" y="25" width="78" height="58" rx="12" fill="#FFAD33" opacity="0.32"/>
-<rect x="22" y="21" width="78" height="58" rx="12" fill="#141826" stroke="#323C59" stroke-width="2"/>
-<text x="61.0" y="61" text-anchor="middle" font-family="M800" font-size="28" letter-spacing="1" fill="#FFAD33">06</text>
+<rect x="26" y="25" width="78" height="58" rx="12" fill="#7489C8" opacity="0.32"/>
+<rect x="22" y="21" width="78" height="58" rx="12" fill="#171D33" stroke="#2A3150" stroke-width="2"/>
+<text x="61.0" y="61" text-anchor="middle" font-family="M800" font-size="28" letter-spacing="1" fill="#7489C8">06</text>
 
 <!-- Title + animated brush wipe -->
-<g class="draw"><g class="" transform="translate(122.0,67.0) scale(1.5756,1.0833)"><path d="M2,7.2 C18,3.6 46,2.2 82,2.4 C122,2.6 162,2.9 191,4.6 C199,5.1 200,7.6 193,8.4 C160,10.2 118,9.6 84,10.1 C52,10.6 24,11.3 7,10.4 C0,10 -1,8 2,7.2 Z" fill="#FFAD33" opacity="0.88"/></g></g>
-<text x="126" y="61" font-family="M800" font-size="36" letter-spacing="-0.5" fill="#F6F0E4">Support My Work</text>
-<path class="tw" style="animation-delay:0s;transform-box:fill-box;transform-origin:center" d="M449.12800000000004,25 C450.38800000000003,32.74 450.38800000000003,32.74 458.12800000000004,34 C450.38800000000003,35.26 450.38800000000003,35.26 449.12800000000004,43 C447.86800000000005,35.26 447.86800000000005,35.26 440.12800000000004,34 C447.86800000000005,32.74 447.86800000000005,32.74 449.12800000000004,25 Z" fill="#FFAD33"/>
-<circle class="pulse" cx="471.12800000000004" cy="52" r="4" fill="#FFAD33"/>
-<circle cx="471.12800000000004" cy="52" r="4" fill="#FFAD33"/>
+<g class="draw"><g class="" transform="translate(122.0,67.0) scale(1.5756,1.0833)"><path d="M2,7.2 C18,3.6 46,2.2 82,2.4 C122,2.6 162,2.9 191,4.6 C199,5.1 200,7.6 193,8.4 C160,10.2 118,9.6 84,10.1 C52,10.6 24,11.3 7,10.4 C0,10 -1,8 2,7.2 Z" fill="#7489C8" opacity="0.88"/></g></g>
+<text x="126" y="61" font-family="M800" font-size="36" letter-spacing="-0.5" fill="#E8ECF6">Support My Work</text>
+<path class="tw" style="animation-delay:0s;transform-box:fill-box;transform-origin:center" d="M449.12800000000004,25 C450.38800000000003,32.74 450.38800000000003,32.74 458.12800000000004,34 C450.38800000000003,35.26 450.38800000000003,35.26 449.12800000000004,43 C447.86800000000005,35.26 447.86800000000005,35.26 440.12800000000004,34 C447.86800000000005,32.74 447.86800000000005,32.74 449.12800000000004,25 Z" fill="#7489C8"/>
+<circle class="pulse" cx="471.12800000000004" cy="52" r="4" fill="#7489C8"/>
+<circle cx="471.12800000000004" cy="52" r="4" fill="#7489C8"/>
 
 <!-- Hairline track with sliding comet glint + mini spinning reel -->
-<line x1="491.12800000000004" y1="52" x2="1128" y2="52" stroke="#242C44" stroke-width="2"/>
-<rect class="slide" x="491.12800000000004" y="50.5" width="70" height="3" rx="1.5" fill="#FFAD33"/>
-<g class="reel"><circle cx="1158" cy="52" r="13" fill="none" stroke="#FFAD33" stroke-width="2.6" stroke-dasharray="5.5 3.4"/><circle cx="1158" cy="52" r="7.5" fill="none" stroke="#FFAD33" stroke-width="1.4" opacity=".55"/><circle cx="1158" cy="52" r="3.6" fill="#FFAD33"/></g>
+<line x1="491.12800000000004" y1="52" x2="1128" y2="52" stroke="#26305A" stroke-width="2"/>
+<rect class="slide" x="491.12800000000004" y="50.5" width="70" height="3" rx="1.5" fill="#7489C8"/>
+<g class="reel"><circle cx="1158" cy="52" r="13" fill="none" stroke="#7489C8" stroke-width="2.6" stroke-dasharray="5.5 3.4"/><circle cx="1158" cy="52" r="7.5" fill="none" stroke="#7489C8" stroke-width="1.4" opacity=".55"/><circle cx="1158" cy="52" r="3.6" fill="#7489C8"/></g>
 </svg>

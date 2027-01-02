@@ -16,28 +16,28 @@
 <defs>
   <clipPath id="fclip"><rect x="1.5" y="1.5" width="1192" height="168" rx="20"/></clipPath>
 </defs>
-<rect x="6.5" y="6.5" width="1192" height="168" rx="20" fill="#1A1714" opacity="0.88"/>
+<rect x="6.5" y="6.5" width="1192" height="168" rx="20" fill="#1E3A8A" opacity="0.88"/>
 <g clip-path="url(#fclip)">
-  <rect x="1.5" y="1.5" width="1192" height="168" fill="#F6F0E4"/>
-  <g transform="translate(0,122)" opacity=".18"><path class="waveB" d="M0,34 Q75,14 150,34 T300,34 T450,34 T600,34 T750,34 T900,34 T1050,34 T1200,34 T1350,34 T1500,34 V90 H0 Z" fill="#5B3DF5"/></g>
-  <g transform="translate(0,132)" opacity=".26"><path class="waveA" d="M0,28 Q75,6 150,28 T300,28 T450,28 T600,28 T750,28 T900,28 T1050,28 T1200,28 T1350,28 T1500,28 V90 H0 Z" fill="#0D9488"/></g>
+  <rect x="1.5" y="1.5" width="1192" height="168" fill="#EEF1F7"/>
+  <g transform="translate(0,122)" opacity=".18"><path class="waveB" d="M0,34 Q75,14 150,34 T300,34 T450,34 T600,34 T750,34 T900,34 T1050,34 T1200,34 T1350,34 T1500,34 V90 H0 Z" fill="#3651A8"/></g>
+  <g transform="translate(0,132)" opacity=".26"><path class="waveA" d="M0,28 Q75,6 150,28 T300,28 T450,28 T600,28 T750,28 T900,28 T1050,28 T1200,28 T1350,28 T1500,28 V90 H0 Z" fill="#1E3A8A"/></g>
 
-  <line x1="52" y1="44" x2="528.0" y2="44" stroke="#D5C8B2" stroke-width="1.8"/>
-  <line x1="664.0" y1="44" x2="1140" y2="44" stroke="#D5C8B2" stroke-width="1.8"/>
+  <line x1="52" y1="44" x2="528.0" y2="44" stroke="#D8DEEA" stroke-width="1.8"/>
+  <line x1="664.0" y1="44" x2="1140" y2="44" stroke="#D8DEEA" stroke-width="1.8"/>
 
-  <g class="reel"><circle cx="562.0" cy="44" r="14" fill="none" stroke="#0D9488" stroke-width="2.6" stroke-dasharray="5.9 3.6"/><circle cx="562.0" cy="44" r="8.1" fill="none" stroke="#0D9488" stroke-width="1.4" opacity=".55"/><circle cx="562.0" cy="44" r="3.9" fill="#0D9488"/></g>
-  <path  d="M596.0,31 A13,13 0 1 0 596.0,57 A16.2,16.2 0 0 1 596.0,31 Z" fill="#5B3DF5"/>
-  <g class="reel"><circle cx="630.0" cy="44" r="14" fill="none" stroke="#C22B72" stroke-width="2.6" stroke-dasharray="5.9 3.6"/><circle cx="630.0" cy="44" r="8.1" fill="none" stroke="#C22B72" stroke-width="1.4" opacity=".55"/><circle cx="630.0" cy="44" r="3.9" fill="#C22B72"/></g>
-  <path class="tw" style="animation-delay:0s;transform-box:fill-box;transform-origin:center" d="M652.0,22 C652.84,27.16 652.84,27.16 658.0,28 C652.84,28.84 652.84,28.84 652.0,34 C651.16,28.84 651.16,28.84 646.0,28 C651.16,27.16 651.16,27.16 652.0,22 Z" fill="#D9531E"/>
-  <path class="tw" style="animation-delay:1.2s;transform-box:fill-box;transform-origin:center" d="M540.0,23 C540.7,27.3 540.7,27.3 545.0,28 C540.7,28.7 540.7,28.7 540.0,33 C539.3,28.7 539.3,28.7 535.0,28 C539.3,27.3 539.3,27.3 540.0,23 Z" fill="#0D9488"/>
+  <g class="reel"><circle cx="562.0" cy="44" r="14" fill="none" stroke="#1E3A8A" stroke-width="2.6" stroke-dasharray="5.9 3.6"/><circle cx="562.0" cy="44" r="8.1" fill="none" stroke="#1E3A8A" stroke-width="1.4" opacity=".55"/><circle cx="562.0" cy="44" r="3.9" fill="#1E3A8A"/></g>
+  <path  d="M596.0,31 A13,13 0 1 0 596.0,57 A16.2,16.2 0 0 1 596.0,31 Z" fill="#3651A8"/>
+  <g class="reel"><circle cx="630.0" cy="44" r="14" fill="none" stroke="#4C6EF5" stroke-width="2.6" stroke-dasharray="5.9 3.6"/><circle cx="630.0" cy="44" r="8.1" fill="none" stroke="#4C6EF5" stroke-width="1.4" opacity=".55"/><circle cx="630.0" cy="44" r="3.9" fill="#4C6EF5"/></g>
+  <path class="tw" style="animation-delay:0s;transform-box:fill-box;transform-origin:center" d="M652.0,22 C652.84,27.16 652.84,27.16 658.0,28 C652.84,28.84 652.84,28.84 652.0,34 C651.16,28.84 651.16,28.84 646.0,28 C651.16,27.16 651.16,27.16 652.0,22 Z" fill="#56607A"/>
+  <path class="tw" style="animation-delay:1.2s;transform-box:fill-box;transform-origin:center" d="M540.0,23 C540.7,27.3 540.7,27.3 545.0,28 C540.7,28.7 540.7,28.7 540.0,33 C539.3,28.7 539.3,28.7 535.0,28 C539.3,27.3 539.3,27.3 540.0,23 Z" fill="#1E3A8A"/>
 
-  <g class="draw"><g class="" transform="translate(464.4,95.0) scale(1.3159,0.9167)"><path d="M2,7.2 C18,3.6 46,2.2 82,2.4 C122,2.6 162,2.9 191,4.6 C199,5.1 200,7.6 193,8.4 C160,10.2 118,9.6 84,10.1 C52,10.6 24,11.3 7,10.4 C0,10 -1,8 2,7.2 Z" fill="#0D9488" opacity="0.88"/></g></g>
-  <text x="596.0" y="89" text-anchor="middle" font-family="M800" font-size="24" fill="#171412">Calm. Sharp. Anime.</text>
-  <text x="596.0" y="124" text-anchor="middle" font-family="M700" font-size="12" letter-spacing="4" fill="#171412">ZYKRAVE — THANKS FOR STOPPING BY</text>
+  <g class="draw"><g class="" transform="translate(464.4,95.0) scale(1.3159,0.9167)"><path d="M2,7.2 C18,3.6 46,2.2 82,2.4 C122,2.6 162,2.9 191,4.6 C199,5.1 200,7.6 193,8.4 C160,10.2 118,9.6 84,10.1 C52,10.6 24,11.3 7,10.4 C0,10 -1,8 2,7.2 Z" fill="#1E3A8A" opacity="0.88"/></g></g>
+  <text x="596.0" y="89" text-anchor="middle" font-family="M800" font-size="24" fill="#111827">Calm. Sharp. Anime.</text>
+  <text x="596.0" y="124" text-anchor="middle" font-family="M700" font-size="12" letter-spacing="4" fill="#111827">ZYKRAVE — THANKS FOR STOPPING BY</text>
 
   <!-- Mini END tape stamp -->
-  <circle class="blink" cx="1098" cy="138" r="4" fill="#C22B72"/>
-  <text x="1108" y="142" font-family="M700" font-size="11" letter-spacing="1.8" fill="#171412">END</text>
+  <circle class="blink" cx="1098" cy="138" r="4" fill="#4C6EF5"/>
+  <text x="1108" y="142" font-family="M700" font-size="11" letter-spacing="1.8" fill="#111827">END</text>
 </g>
-<rect x="1.5" y="1.5" width="1192" height="168" rx="20" fill="none" stroke="#1E1A16" stroke-width="2.2"/>
+<rect x="1.5" y="1.5" width="1192" height="168" rx="20" fill="none" stroke="#26305A" stroke-width="2.2"/>
 </svg>

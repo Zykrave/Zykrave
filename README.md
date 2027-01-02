@@ -9,26 +9,26 @@
 <p align="center">
   <a href="https://discord.gg/nRMsPqwfES">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Discord-43F3C8?style=for-the-badge&logo=discord&logoColor=0C0E17">
-      <img src="https://img.shields.io/badge/Discord-0D9488?style=for-the-badge&logo=discord&logoColor=FFFDF8" alt="Discord">
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Discord-8EA6F8?style=for-the-badge&logo=discord&logoColor=0C1020">
+      <img src="https://img.shields.io/badge/Discord-1E3A8A?style=for-the-badge&logo=discord&logoColor=FFFFFF" alt="Discord">
     </picture>
   </a>
   <a href="https://t.me/Zykrave_omniverse">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Telegram-8C7BFF?style=for-the-badge&logo=telegram&logoColor=0C0E17">
-      <img src="https://img.shields.io/badge/Telegram-5B3DF5?style=for-the-badge&logo=telegram&logoColor=FFFDF8" alt="Telegram">
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Telegram-26305A?style=for-the-badge&logo=telegram&logoColor=E8ECF6">
+      <img src="https://img.shields.io/badge/Telegram-DCE3F5?style=for-the-badge&logo=telegram&logoColor=1E3A8A" alt="Telegram">
     </picture>
   </a>
   <a href="https://anilist.co/user/Zykrave">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/AniList-FF5DA2?style=for-the-badge&logo=anilist&logoColor=0C0E17">
-      <img src="https://img.shields.io/badge/AniList-C22B72?style=for-the-badge&logo=anilist&logoColor=FFFDF8" alt="AniList">
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/AniList-6D86E8?style=for-the-badge&logo=anilist&logoColor=0C1020">
+      <img src="https://img.shields.io/badge/AniList-2C3E99?style=for-the-badge&logo=anilist&logoColor=FFFFFF" alt="AniList">
     </picture>
   </a>
   <a href="https://zykrave-omniverse.vercel.app">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-F6F0E4?style=for-the-badge&logo=vercel&logoColor=0C0E17">
-      <img src="https://img.shields.io/badge/Portfolio-171412?style=for-the-badge&logo=vercel&logoColor=F6F0E4" alt="Portfolio">
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-E8ECF6?style=for-the-badge&logo=vercel&logoColor=0C1020">
+      <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio">
     </picture>
   </a>
 </p>
@@ -144,26 +144,26 @@ object Zykrave {
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=Zykrave&show_icons=true&bg_color=141826&title_color=43F3C8&text_color=F6F0E4&icon_color=FF5DA2&border_color=323C59&border_radius=18">
-    <img src="https://github-readme-stats.shion.dev/api?username=Zykrave&show_icons=true&bg_color=FFFDF8&title_color=0D9488&text_color=171412&icon_color=C22B72&border_color=1E1A16&border_radius=18" alt="GitHub stats" height="170">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=Zykrave&show_icons=true&bg_color=171D33&title_color=8EA6F8&text_color=E8ECF6&icon_color=8EA6F8&border_color=2A3150&border_radius=18">
+    <img src="https://github-readme-stats.shion.dev/api?username=Zykrave&show_icons=true&bg_color=FFFFFF&title_color=1E3A8A&text_color=111827&icon_color=1E3A8A&border_color=D8DEEA&border_radius=18" alt="GitHub stats" height="170">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=Zykrave&layout=compact&bg_color=141826&title_color=8C7BFF&text_color=F6F0E4&border_color=323C59&border_radius=18">
-    <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Zykrave&layout=compact&bg_color=FFFDF8&title_color=5B3DF5&text_color=171412&border_color=1E1A16&border_radius=18" alt="Top languages" height="170">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=Zykrave&layout=compact&bg_color=171D33&title_color=8EA6F8&text_color=E8ECF6&border_color=2A3150&border_radius=18">
+    <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Zykrave&layout=compact&bg_color=FFFFFF&title_color=1E3A8A&text_color=111827&border_color=D8DEEA&border_radius=18" alt="Top languages" height="170">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Zykrave&background=141826&border=323C59&stroke=323C59&ring=43F3C8&fire=FF5DA2&currStreakNum=F6F0E4&sideNums=F6F0E4&currStreakLabel=43F3C8&sideLabels=9AA6BF&dates=9AA6BF&border_radius=18">
-    <img src="https://streak-stats.demolab.com/?user=Zykrave&background=FFFDF8&border=1E1A16&stroke=1E1A16&ring=0D9488&fire=C22B72&currStreakNum=171412&sideNums=171412&currStreakLabel=0D9488&sideLabels=5E564B&dates=5E564B&border_radius=18" alt="GitHub streak">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Zykrave&background=171D33&border=2A3150&stroke=2A3150&ring=8EA6F8&fire=8EA6F8&currStreakNum=E8ECF6&sideNums=E8ECF6&currStreakLabel=8EA6F8&sideLabels=9AA3BC&dates=9AA3BC&border_radius=18">
+    <img src="https://streak-stats.demolab.com/?user=Zykrave&background=FFFFFF&border=D8DEEA&stroke=D8DEEA&ring=1E3A8A&fire=1E3A8A&currStreakNum=111827&sideNums=111827&currStreakLabel=1E3A8A&sideLabels=56607A&dates=56607A&border_radius=18" alt="GitHub streak">
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Zykrave&theme=tokyonight">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Zykrave&theme=solarized" alt="Contribution activity graph" width="100%">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Zykrave&theme=default" alt="Contribution activity graph" width="100%">
   </picture>
 </p>
 
@@ -178,26 +178,26 @@ object Zykrave {
 <p align="center">
   <a href="https://ko-fi.com/zykrave">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Support_me_on_Ko--fi-43F3C8?style=for-the-badge&logo=ko-fi&logoColor=0C0E17">
-      <img src="https://img.shields.io/badge/Support_me_on_Ko--fi-0D9488?style=for-the-badge&logo=ko-fi&logoColor=FFFDF8" alt="Ko-fi">
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Support_me_on_Ko--fi-8EA6F8?style=for-the-badge&logo=ko-fi&logoColor=0C1020">
+      <img src="https://img.shields.io/badge/Support_me_on_Ko--fi-1E3A8A?style=for-the-badge&logo=ko-fi&logoColor=FFFFFF" alt="Ko-fi">
     </picture>
   </a>
   <a href="https://www.patreon.com/Zykrave">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Patreon-FF5DA2?style=for-the-badge&logo=patreon&logoColor=0C0E17">
-      <img src="https://img.shields.io/badge/Patreon-C22B72?style=for-the-badge&logo=patreon&logoColor=FFFDF8" alt="Patreon">
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Patreon-26305A?style=for-the-badge&logo=patreon&logoColor=E8ECF6">
+      <img src="https://img.shields.io/badge/Patreon-DCE3F5?style=for-the-badge&logo=patreon&logoColor=1E3A8A" alt="Patreon">
     </picture>
   </a>
   <a href="https://www.patreon.com/Zykrave/membership">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Join_Membership-FFAD33?style=for-the-badge&logo=patreon&logoColor=0C0E17">
-      <img src="https://img.shields.io/badge/Join_Membership-D9531E?style=for-the-badge&logo=patreon&logoColor=FFFDF8" alt="Patreon Membership">
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Join_Membership-E8ECF6?style=for-the-badge&logo=patreon&logoColor=0C1020">
+      <img src="https://img.shields.io/badge/Join_Membership-111827?style=for-the-badge&logo=patreon&logoColor=FFFFFF" alt="Patreon Membership">
     </picture>
   </a>
   <br><br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=Zykrave&color=43F3C8&style=flat-square&label=Profile+views">
-    <img src="https://komarev.com/ghpvc/?username=Zykrave&color=0D9488&style=flat-square&label=Profile+views" alt="Profile views">
+    <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=Zykrave&color=8EA6F8&style=flat-square&label=Profile+views">
+    <img src="https://komarev.com/ghpvc/?username=Zykrave&color=1E3A8A&style=flat-square&label=Profile+views" alt="Profile views">
   </picture>
 </p>
 

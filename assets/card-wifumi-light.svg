@@ -33,77 +33,77 @@
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important}.draw{clip-path:none !important}}
 </style>
 <defs>
-  <pattern id="ctone" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#0D9488"/></pattern>
+  <pattern id="ctone" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#1D4ED8"/></pattern>
   <clipPath id="cardClip"><rect x="1.5" y="1.5" width="591" height="383" rx="20"/></clipPath>
   <clipPath id="panel"><rect x="16" y="16" width="562" height="168" rx="14"/></clipPath>
 </defs>
 
 <!-- Neo-Manga Ink hard offset shadow -->
-<rect x="7.5" y="7.5" width="591" height="383" rx="20" fill="#1A1714" opacity="0.92"/>
+<rect x="7.5" y="7.5" width="591" height="383" rx="20" fill="#1E3A8A" opacity="0.92"/>
 
 <g clip-path="url(#cardClip)">
   <!-- Card base -->
-  <rect x="1.5" y="1.5" width="591" height="383" rx="20" fill="#FFFDF8"/>
+  <rect x="1.5" y="1.5" width="591" height="383" rx="20" fill="#FFFFFF"/>
 
   <!-- Diagonal shimmer sweep (OVA / holographic gloss) -->
-  <rect class="shine" x="0" y="0" width="110" height="392" fill="#0D9488" opacity=".14" transform="skewX(-22)"/>
+  <rect class="shine" x="0" y="0" width="110" height="392" fill="#1D4ED8" opacity=".14" transform="skewX(-22)"/>
 
   <!-- Upper illustration panel -->
   <g clip-path="url(#panel)">
-    <rect x="16" y="16" width="562" height="168" fill="#F2E9D8"/>
+    <rect x="16" y="16" width="562" height="168" fill="#E8EDF7"/>
     <!-- Halftone corner wash -->
     <polygon points="330,16 578,16 578,184 280,184" fill="url(#ctone)" opacity=".14"/>
     <!-- Subtle flowing Astral Tide wave inside panel -->
-    <g transform="translate(0,152)" opacity=".20"><path class="wave" d="M0,18 Q50,2 100,18 T200,18 T300,18 T400,18 T500,18 T600,18 T700,18 T800,18 V50 H0 Z" fill="#0D9488"/></g>
+    <g transform="translate(0,152)" opacity=".20"><path class="wave" d="M0,18 Q50,2 100,18 T200,18 T300,18 T400,18 T500,18 T600,18 T700,18 T800,18 V50 H0 Z" fill="#1D4ED8"/></g>
     <!-- Rotating dashed orbit ring around illustration -->
     <g transform="translate(467,114)">
       <g class="orbRing">
-        <circle r="66" fill="none" stroke="#5B3DF5" stroke-width="1.3" stroke-dasharray="10 8" opacity=".45"/>
+        <circle r="66" fill="none" stroke="#56607A" stroke-width="1.3" stroke-dasharray="10 8" opacity=".45"/>
       </g>
     </g>
   </g>
-  <rect x="16" y="16" width="562" height="168" rx="14" fill="none" stroke="#D5C8B2" stroke-width="1.4"/>
+  <rect x="16" y="16" width="562" height="168" rx="14" fill="none" stroke="#D8DEEA" stroke-width="1.4"/>
 
   <!-- Big manga issue number -->
-  <text x="34" y="164" font-family="M300" font-size="92" letter-spacing="-4" fill="#171412" opacity=".88">08</text>
+  <text x="34" y="164" font-family="M300" font-size="92" letter-spacing="-4" fill="#111827" opacity=".88">08</text>
 
   <!-- Tape/issue chip -->
-  <rect x="34" y="34" width="118.402" height="26" rx="13" fill="#FFFDF8" stroke="#D5C8B2" stroke-width="1.4"/>
-  <text x="46" y="51.5" font-family="M700" font-size="11" letter-spacing="2" fill="#5E564B">PROJECT / 08</text>
+  <rect x="34" y="34" width="118.402" height="26" rx="13" fill="#FFFFFF" stroke="#D8DEEA" stroke-width="1.4"/>
+  <text x="46" y="51.5" font-family="M700" font-size="11" letter-spacing="2" fill="#56607A">PROJECT / 08</text>
 
   <!-- Custom animated app illustration (static base transform so delay never jumps) -->
   <g transform="translate(414,62) scale(1.06)">
-    <g class="ill"><path class="arc3" d="M14,44 A52,52 0 0 1 86,44" fill="none" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path class="arc2" d="M26,56 A36,36 0 0 1 74,56" fill="none" stroke="#5B3DF5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path class="arc1" d="M38,68 A19,19 0 0 1 62,68" fill="none" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="80" r="6" fill="#0D9488"/><circle class="subp" cx="50" cy="80" r="14" fill="#0D9488" fill-opacity=".18"/></g>
+    <g class="ill"><path class="arc3" d="M14,44 A52,52 0 0 1 86,44" fill="none" stroke="#1D4ED8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path class="arc2" d="M26,56 A36,36 0 0 1 74,56" fill="none" stroke="#56607A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path class="arc1" d="M38,68 A19,19 0 0 1 62,68" fill="none" stroke="#1D4ED8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="80" r="6" fill="#1D4ED8"/><circle class="subp" cx="50" cy="80" r="14" fill="#1D4ED8" fill-opacity=".18"/></g>
   </g>
 
   <!-- Status pill -->
   <g transform="translate(393.654,34)">
-    <rect width="167.346" height="26" rx="13" fill="#FFFDF8" stroke="#D5C8B2" stroke-width="1.4"/>
-    <circle class="pulse" cx="15" cy="13" r="4" fill="#0D9488"/>
-    <circle cx="15" cy="13" r="4" fill="#0D9488"/>
-    <text x="27" y="17.5" font-family="M700" font-size="12" letter-spacing="2.2" fill="#171412">IN DEVELOPMENT</text>
+    <rect width="167.346" height="26" rx="13" fill="#FFFFFF" stroke="#D8DEEA" stroke-width="1.4"/>
+    <circle class="pulse" cx="15" cy="13" r="4" fill="#1D4ED8"/>
+    <circle cx="15" cy="13" r="4" fill="#1D4ED8"/>
+    <text x="27" y="17.5" font-family="M700" font-size="12" letter-spacing="2.2" fill="#111827">IN DEVELOPMENT</text>
   </g>
 
   <!-- Title + brush wipe + mini OVA equalizer -->
-  <g class="draw"><g class="" transform="translate(28.0,234.0) scale(0.6490,0.8333)"><path d="M2,7.2 C18,3.6 46,2.2 82,2.4 C122,2.6 162,2.9 191,4.6 C199,5.1 200,7.6 193,8.4 C160,10.2 118,9.6 84,10.1 C52,10.6 24,11.3 7,10.4 C0,10 -1,8 2,7.2 Z" fill="#0D9488" opacity="0.88"/></g></g>
-  <text x="32" y="229" font-family="M800" font-size="32" letter-spacing="-0.5" fill="#171412">WIFUMI</text>
-  <g opacity="0.85"><rect class="eqm" style="animation-delay:0.65s" x="524" y="212" width="7" height="20" rx="2" fill="#0D9488"/><rect class="eqm" style="animation-delay:0.90s" x="534" y="206" width="7" height="26" rx="2" fill="#5B3DF5"/><rect class="eqm" style="animation-delay:1.10s" x="544" y="216" width="7" height="16" rx="2" fill="#D9531E"/></g>
-  <text x="32" y="260" font-family="M700" font-size="12" letter-spacing="2.4" fill="#0D9488">ANDROID · NETWORK TOOLS</text>
-  <text x="32" y="292" font-family="M400" font-size="17" fill="#5E564B">Speed test, Wi-Fi analyzer and</text><text x="32" y="317" font-family="M400" font-size="17" fill="#5E564B">network tools in one app.</text>
+  <g class="draw"><g class="" transform="translate(28.0,234.0) scale(0.6490,0.8333)"><path d="M2,7.2 C18,3.6 46,2.2 82,2.4 C122,2.6 162,2.9 191,4.6 C199,5.1 200,7.6 193,8.4 C160,10.2 118,9.6 84,10.1 C52,10.6 24,11.3 7,10.4 C0,10 -1,8 2,7.2 Z" fill="#1D4ED8" opacity="0.88"/></g></g>
+  <text x="32" y="229" font-family="M800" font-size="32" letter-spacing="-0.5" fill="#111827">WIFUMI</text>
+  <g opacity="0.85"><rect class="eqm" style="animation-delay:0.65s" x="524" y="212" width="7" height="20" rx="2" fill="#1D4ED8"/><rect class="eqm" style="animation-delay:0.90s" x="534" y="206" width="7" height="26" rx="2" fill="#56607A"/><rect class="eqm" style="animation-delay:1.10s" x="544" y="216" width="7" height="16" rx="2" fill="#56607A"/></g>
+  <text x="32" y="260" font-family="M700" font-size="12" letter-spacing="2.4" fill="#1D4ED8">ANDROID · NETWORK TOOLS</text>
+  <text x="32" y="292" font-family="M400" font-size="17" fill="#56607A">Speed test, Wi-Fi analyzer and</text><text x="32" y="317" font-family="M400" font-size="17" fill="#56607A">network tools in one app.</text>
 
   <!-- Cartridge bottom progress/meter track -->
-  <rect x="32" y="332" width="527" height="4" rx="2" fill="#D5C8B2" opacity=".55"/>
-  <rect class="meter" x="32" y="332" width="527" height="4" rx="2" fill="#0D9488" opacity="0.85"/>
+  <rect x="32" y="332" width="527" height="4" rx="2" fill="#D8DEEA" opacity=".55"/>
+  <rect class="meter" x="32" y="332" width="527" height="4" rx="2" fill="#1D4ED8" opacity="0.85"/>
 
   <!-- CTA + ANDROID tag -->
-  <text x="32" y="365" font-family="M700" font-size="15" fill="#5E564B">Coming soon</text>
+  <text x="32" y="365" font-family="M700" font-size="15" fill="#56607A">Coming soon</text>
   <g transform="translate(478.1255,348)">
-    <rect width="80.8745" height="24" rx="12" fill="#0D9488" fill-opacity=".16" stroke="#0D9488" stroke-opacity=".35" stroke-width="1"/>
-    <text x="11" y="16" font-family="M700" font-size="11" letter-spacing="1.6" fill="#0D9488">ANDROID</text>
+    <rect width="80.8745" height="24" rx="12" fill="#1D4ED8" fill-opacity=".16" stroke="#1D4ED8" stroke-opacity=".35" stroke-width="1"/>
+    <text x="11" y="16" font-family="M700" font-size="11" letter-spacing="1.6" fill="#1D4ED8">ANDROID</text>
   </g>
 </g>
 
 <!-- Outer comic border + counter-orbiting glowing borders -->
-<rect x="1.5" y="1.5" width="591" height="383" rx="20" fill="none" stroke="#1E1A16" stroke-width="2.2"/>
-<rect class="btrace" x="1.5" y="1.5" width="591" height="383" rx="20" fill="none" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/><rect class="btrace2" x="1.5" y="1.5" width="591" height="383" rx="20" fill="none" stroke="#5B3DF5" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="1.5" y="1.5" width="591" height="383" rx="20" fill="none" stroke="#26305A" stroke-width="2.2"/>
+<rect class="btrace" x="1.5" y="1.5" width="591" height="383" rx="20" fill="none" stroke="#1D4ED8" stroke-width="2.6" stroke-linecap="round"/><rect class="btrace2" x="1.5" y="1.5" width="591" height="383" rx="20" fill="none" stroke="#56607A" stroke-width="2.2" stroke-linecap="round"/>
 </svg>
